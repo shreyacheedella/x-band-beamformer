@@ -1,0 +1,4 @@
+(version 1)
+(rule "RF ground gap"
+  (condition "A.NetClass == 'RF_50' && B.Type == 'Zone'")
+  (constraint clearance (min 0.2mm)))

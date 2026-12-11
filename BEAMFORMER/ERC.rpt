@@ -1,0 +1,53 @@
+ERC report (2026-11-27T14:59:01, Encoding UTF8)
+Report includes: Errors
+
+***** Sheet /ADAR1000/
+
+***** Sheet /ADTR1107/
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(2500 mils, 2200 mils): Symbol U2 Pin 7 [VGG_PA, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(2500 mils, 5200 mils): Symbol U3 Pin 7 [VGG_PA, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(4700 mils, 1800 mils): Symbol U2 Pin 23 [VGG_LNA, Power input, Line]
+[pin_to_pin]: Pins of type Power output and Power output are connected
+    ; error
+    @(4700 mils, 2000 mils): Symbol U2 Pin 21 [VSS_SW, Power output, Line]
+    @(4700 mils, 5000 mils): Symbol U3 Pin 21 [VSS_SW, Power output, Line]
+[pin_to_pin]: Pins of type Power output and Power output are connected
+    ; error
+    @(4700 mils, 5000 mils): Symbol U3 Pin 21 [VSS_SW, Power output, Line]
+    @(8900 mils, 5000 mils): Symbol U5 Pin 21 [VSS_SW, Power output, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(6700 mils, 2100 mils): Symbol U4 Pin 7 [VGG_PA, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(6700 mils, 5200 mils): Symbol U5 Pin 7 [VGG_PA, Power input, Line]
+[pin_to_pin]: Pins of type Power output and Power output are connected
+    ; error
+    @(8900 mils, 1900 mils): Symbol U4 Pin 21 [VSS_SW, Power output, Line]
+    @(8900 mils, 5000 mils): Symbol U5 Pin 21 [VSS_SW, Power output, Line]
+
+***** Sheet /CONNECTORS/
+[pin_to_pin]: Pins of type Power output and Power output are connected
+    ; error
+    @(3400 mils, 4500 mils): Symbol #FLG05 Pin 1 [Power output, Line]
+    @(3400 mils, 5300 mils): Symbol #FLG010 Pin 1 [Power output, Line]
+
+***** Sheet /POWER/
+[pin_to_pin]: Pins of type Output and Power output are connected
+    ; error
+    @(9700 mils, 7600 mils): Symbol U7 Pin 5 [OUT, Output, Line]
+    @(8900 mils, 5000 mils): Symbol U5 Pin 21 [VSS_SW, Power output, Line]
+
+ ** ERC messages: 10  Errors 10  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
