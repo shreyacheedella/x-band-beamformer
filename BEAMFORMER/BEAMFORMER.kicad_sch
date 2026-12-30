@@ -5124,7 +5124,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 118.11 129.54 0)
+			(at 116.84 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
